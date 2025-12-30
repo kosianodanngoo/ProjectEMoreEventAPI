@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.kosianodangoo.projectemoreeventapi.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "projecte_more_event_api.refmap.json",
+  "mixins": [
+    "KnowledgeImpl$DefaultImplMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
